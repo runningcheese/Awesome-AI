@@ -155,6 +155,10 @@ Token 计算 3：[https://openai.deepakness.com](https://openai.deepakness.com)
 
 合租地址：[https://nf.video/yinhe/web](https://nf.video/yinhe/web?sharedId=168169)
 
+如果需要**独立原号（非拼车合租、对话与 Codex 配额独享）**，或需要**国内正规增值税普通发票 / 企业 6% 专票报销**：
+
+独立原号免密码开通与国内开票方案：[PayForGPT](https://payforgpt.com/price)（支持支付宝与企业对公转账，不索要账号密码，1–4 席原价开数电普票，5 席起支持 6% 专票与合同）
+
 
 
 <br/>

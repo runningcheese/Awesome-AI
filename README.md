@@ -19,6 +19,7 @@
 
 ##  一、官方网站
 
+- [EmbodiedCN 具身中国](https://embodiedcn.com/) - 收录 628 款人形机器人型号、250 家厂商与 826 项配置的可溯源中文目录与参数对比平台（另提供 [法语版 Entropy Robot](https://entropyrobot.com/) 与 [西语版 LookForBot](https://lookforbot.com/)）。
 <br/>
 
 ### 1.1、免费帐户
